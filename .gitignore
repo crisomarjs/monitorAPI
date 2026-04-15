@@ -1,0 +1,14 @@
+# Entornos virtuales
+venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Binarios de Playwright (navegadores)
+pw-browsers/
+
+# Otros archivos de entorno comunes
+.env
+.venv
+env/
