@@ -23,6 +23,10 @@ El flujo de trabajo está optimizado para evitar el desfase de caché y garantiz
 4. **Carga Forzada:** Se accede a la URL con un parámetro de tiempo dinámico (`?t=timestamp`) para saltar proxies y balanceadores.
 5. **Inspección de Estado:** Se analiza el código de respuesta HTTP y el contenido renderizado.
 
+### Flujo entre Zabbix, n8n y apiMonitor
+<img width="1083" height="970" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/a99fdd0d-c744-4ac7-b48c-7f9afd156f1b" />
+
+
 ## 📂 Estructura del Proyecto
 
 * `app.py`: Servidor FastAPI que gestiona los endpoints y el ciclo de vida de las tareas asíncronas.
@@ -51,6 +55,3 @@ pip install fastapi uvicorn playwright dnspython requests
 # Instalar navegadores de Playwright
 playwright install chromium
 ```
-# Flujo entre Zabbix, n8n y apiMonitor
-<img width="1083" height="970" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/a99fdd0d-c744-4ac7-b48c-7f9afd156f1b" />
-
